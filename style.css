@@ -1,0 +1,64 @@
+body {
+    font-family: sans-serif;
+}
+header {
+    background-color: white;
+    border: 5px solid blue;
+    border-radius: 15px;
+    padding: 5px;
+}
+header a{
+    text-decoration: none;
+    padding: 5px;
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+}
+.pp{
+    text-align: center;  
+    background-color: rgb(122, 227, 239);
+    font-size: 20px;
+    color: blue;
+    padding: 10px;
+    border-radius: 15px;
+}
+.pad{
+    background-color: white;
+    border: 3px solid rgb(151, 151, 151);
+    padding: 5px;
+}
+nav {
+    margin: 20px;
+    padding: 10px;
+    border: 1px solid lightgrey;
+}
+nav a {
+    margin: 60px;
+    font-size: 20px;
+    text-decoration: none;
+    color: rgd(90,90,90);
+}
+select {
+    padding: 20px;
+    border: 2px solid lightgrey;
+    font-size: 20px;
+}
+select option {
+    color: rgb(90, 90, 90);
+}
+.fer{
+    background-color: rgb(255, 122, 122);
+    padding: 10px;
+    border-radius: 15px;
+}
+main {
+    margin: 10px
+}
+.c {
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    border: 5px solid black;
+}
+
+
